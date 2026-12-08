@@ -27,23 +27,11 @@ date: 2025-05-28
 
 ### 推广
 
-#### 汉堡云
+#### 腾讯云
 
-[汉堡云服务器](https://hbyidc.com/recommend/OKkxTzgMP6k7)，专为饥荒打造！官方合作商「汉堡云」带来高性能游戏服务器，首月低至6折！
+【腾讯云】云服务器、云数据库、COS、CDN、短信等云产品特惠热卖中，[查看详情](https://curl.qcloud.com/2hqqUCWI)
 
-   - 云产品：NAT云（游戏云电脑）/ 云服务器ECS等多款上云产品
-   - 地域选择： 湖北襄阳 / 内蒙古呼和浩特 / 江苏宿迁 / 中国香港 / 美国洛杉矶
-   - CPU选择：从E5入门CPU到英特尔铂金CPU再到i9-12900K消费级CPU，均有涉猎
-   - 新用户尊享DMP渠道价，云服务器ECS/轻量云LS/游戏云GYC产品首月6折
-
-**优惠码**：`DMPqd6666` [点我立即购买](https://hbyidc.com/recommend/OKkxTzgMP6k7)
-
-::: tip
-汉堡云含有饥荒管理平台的系统镜像，小白购买云服务器后可直接开服，省去部署平台和安装游戏的步骤
-详细步骤 [汉堡云操作指南](https://docs.hbyidc.com/node/0199dece-884c-7229-9e23-3fc2f39953e0)
-:::
-
-[![汉堡云](assets/server/hbyidc.webp)](https://hbyidc.com/recommend/OKkxTzgMP6k7)
+[![](assets/server/tencent-cloud.webp)](https://curl.qcloud.com/2hqqUCWI)
 
 ---
 
