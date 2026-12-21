@@ -2,7 +2,7 @@
   "name": "dst-management-platform-docs",
   "description": "饥荒管理平台文档",
   "version": "v3",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "type": "module",
   "scripts": {
     "docs:build": "vuepress-vite build src",

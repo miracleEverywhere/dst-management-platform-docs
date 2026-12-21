@@ -90,7 +90,7 @@ highlights:
         details: 云账号、多房间、多用户、自动备份、地图、控制台与平台工具。
         link: docs/
   - header: 开源、透明、安全
-    description: 所有安装包均由Github Actions自动打包，杜绝投毒和夹带私货。<br >MIT协议，任意修改，允许商用，欢迎提交 Issue 与 PR。
+    description: 所有安装包均由Github Actions自动打包，杜绝投毒和夹带私货。<br >采用 <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE" target="_blank" rel="noreferrer">MITNC-1.0 协议</a>，除协议明确排除的主体外，可修改、分发与商用，欢迎提交 Issue 与 PR。
     features:
       - title: 主项目
         icon: server
@@ -108,7 +108,7 @@ footer: 使用 <a href="https://theme-hope.vuejs.press/zh/" target="_blank">VueP
 
 <section class="dmp-cta">
   <div class="dmp-cta-copy">
-    <p class="dmp-cta-eyebrow">开源 · MIT</p>
+    <p class="dmp-cta-eyebrow">开源 · MITNC-1.0</p>
     <h2>把服务器，交给 DMP</h2>
     <p>从一条命令开始。房间、世界、模组、备份和日志，都在这里。</p>
   </div>
