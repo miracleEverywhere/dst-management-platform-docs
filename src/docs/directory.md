@@ -85,6 +85,12 @@ order: 11
 
 - 存档上传，临时目录，对应路径为：`dmp_files/upload/{上传时的时间戳}/`，该目录会在存档上传完成后删除
 
+- 平台在线更新目录，对应路径为：`dmp_files/dmp_update/`
+  - `download/`：下载的安装包等临时文件，每次更新前会清空重建
+  - `backup/<runId>-<旧版本>-to-<新版本>/`：更新前的数据库备份与旧版本可执行文件，整体保留最近 3 份
+  - `records/`：每次更新的 JSON 记录，保留最近 50 条
+  - `pending.json`、`health.json`、`guard.log`：回滚守护使用的状态、健康标记与日志
+
 ::: tip
 该目录为相对路径
 :::
@@ -137,6 +143,7 @@ order: 11
 - adminlist.txt：饥荒游戏管理员
 - blocklist.txt：饥荒游戏黑名单
 - whitelist.txt：饥荒游戏预留位
+- `~/.klei/DoNotStarveTogether/banned_mods.txt`：全局屏蔽模组名单，每行一个模组 ID，对本机所有集群生效。由「平台管理 → 模组屏蔽」保存后同步生成，平台启动时也会按数据库名单重新同步；请优先通过平台界面维护
 - Master：主世界，`/root/.klei/DoNotStarveTogether/Cluster_{房间ID}/Master`
   - leveldataoverride.lua：世界规则、世界生成设置
   - modoverrides.lua：模组设置

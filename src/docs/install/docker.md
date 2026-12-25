@@ -20,7 +20,7 @@ docker pull ghcr.io/miracleeverywhere/dst-management-platform-api:latest
 也可以通过版本号进行拉取 (**推荐**)
 
 ```shell
-docker pull ghcr.io/miracleeverywhere/dst-management-platform-api:v3.2.3
+docker pull ghcr.io/miracleeverywhere/dst-management-platform-api:v3.2.4
 ```
 
 ## 启动容器
@@ -159,7 +159,7 @@ ghcr.io/miracleeverywhere/dst-management-platform-api:latest
 1. 拉取最新版本的镜像
 
 ```shell
-docker pull ghcr.io/miracleeverywhere/dst-management-platform-api:v3.2.3
+docker pull ghcr.io/miracleeverywhere/dst-management-platform-api:v3.2.4
 ```
 
 1. 停止旧容器
@@ -186,5 +186,5 @@ docker run -itd \
 -v /app/logs:/root/logs \
 -v /etc/localtime:/etc/localtime:ro \
 -v /etc/timezone:/etc/timezone:ro \
-ghcr.io/miracleeverywhere/dst-management-platform-api:v3.2.3
+ghcr.io/miracleeverywhere/dst-management-platform-api:v3.2.4
 ```

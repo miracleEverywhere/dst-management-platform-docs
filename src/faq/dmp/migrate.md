@@ -69,7 +69,7 @@ rm -rf .klei dst/ugc_mods/*
 
 前往房间总览选择你导入的存档
 
-然后进入[房间设置-模组设置](../../docs/setting/mod.md)页面的添加模组标签页，点击**预下载**
+然后进入[房间设置-模组设置](../../docs/setting/mod.md)页面的**配置模组**标签页，点击右上角**模组操作 → 预下载**
 
 ![模组预下载](assets/migrate/migrate-mod.webp)
 

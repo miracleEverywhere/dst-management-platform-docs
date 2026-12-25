@@ -34,4 +34,8 @@ icon: circle-question
 更新期间重新打开「安装游戏」页面会自动接回实时日志；如果任务是由后台更新、定时更新或 AI 诊断修复触发的，页面只会提示已有任务正在进行
 :::
 
+::: tip
+更新脚本以非交互模式执行，不会再弹出 debconf、needrestart 等交互确认；如果更新失败，可参考[安装游戏](../../docs/install.md#日志与状态)，并在终端手动执行 `./manual_update.sh`
+:::
+
 ![更新完成](assets/update-dst/update-dst-complete.webp)

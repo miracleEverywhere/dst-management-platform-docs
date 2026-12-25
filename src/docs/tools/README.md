@@ -30,3 +30,4 @@ dir:
 
 9. [房间监控](room_metrics.md)
 
+10. [游戏大厅](lobby.md)
